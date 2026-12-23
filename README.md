@@ -1,2 +1,3 @@
 # sparkzero-de
-Weiterleitung von sparkzero.de auf sparkze.ro
+
+Leitet sparkzero.de auf https://sparkze.ro weiter. Die eigentliche Seite liegt im Repo spark-zero.
